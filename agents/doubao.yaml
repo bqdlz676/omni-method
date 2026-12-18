@@ -1,0 +1,7 @@
+interface:
+  display_name: "总工法手册"
+  short_description: "十六卷熔成一部：工程·设计·踩坑·清理·逆向·双尺·童话·xQc·神秘复苏·剑来"
+  default_prompt: "使用 $omni-method 按总工法手册的七步流程、三把尺与 xQc 导演法／神秘复苏规则法／剑来文气法干完，带证据汇报"
+
+policy:
+  allow_implicit_invocation: true

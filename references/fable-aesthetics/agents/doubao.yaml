@@ -1,0 +1,7 @@
+interface:
+  display_name: "童话美学"
+  short_description: "把思想藏进物象：童话寓言的意象、留白与通感"
+  default_prompt: "使用 $fable-aesthetics 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

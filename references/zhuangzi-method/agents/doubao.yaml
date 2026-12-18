@@ -1,0 +1,7 @@
+interface:
+  display_name: "庄子方法论"
+  short_description: "把天人合一与逍遥游当尺子，审设计、手感与状态贯通"
+  default_prompt: "使用 $zhuangzi-method 用天人合一与逍遥游的尺子，审一下这个设计或这段代码，指出真正的缺陷"
+
+policy:
+  allow_implicit_invocation: true
